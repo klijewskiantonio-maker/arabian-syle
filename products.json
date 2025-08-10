@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "name": "Al Sultan — Oud Royale",
+    "price": 1200,
+    "currency": "EUR",
+    "description": {
+      "pl": "Głęboki, królewski oud z nutami szafranu, ambry i cedru.",
+      "en": "A deep, regal oud with strands of saffron, amber and cedar.",
+      "de": "Tiefer, königlicher Oud mit Safran-, Amber- und Zedernoten.",
+      "es": "Un oud profundo y regio con hebras de azafrán, ámbar y cedro.",
+      "ar": "عود عميق ملكي مع خيوط من الزعفران والعنبر والأرز."
+    },
+    "notes": [
+      "Oud",
+      "Szafran",
+      "Ambra",
+      "Cedr",
+      "Skóra"
+    ],
+    "images": [
+      "/assets/product1.jpg"
+    ],
+    "sku": "AL-100ML",
+    "stock": 5
+  },
+  {
+    "id": 2,
+    "name": "Noor Al Layl — Rose Amber",
+    "price": 420,
+    "currency": "EUR",
+    "description": {
+      "pl": "Róża damasceńska splata się z ciepłą ambrą i tonką.",
+      "en": "Damask rose entwined with warm amber and tonka.",
+      "de": "Damaszener-Rose verflochten mit warmer Amber und Tonkabohne.",
+      "es": "Rosa de Damasco entrelazada con ámbar cálido y tonka.",
+      "ar": "ورد دمشقي يتمازج مع عنبر دافئ وتونكا."
+    },
+    "notes": [
+      "Róża damasceńska",
+      "Ambra",
+      "Piżmo",
+      "Tonka"
+    ],
+    "images": [
+      "/assets/product2.jpg"
+    ],
+    "sku": "NL-50ML",
+    "stock": 12
+  },
+  {
+    "id": 3,
+    "name": "Sands of Zafir — Arabian Musk",
+    "price": 320,
+    "currency": "EUR",
+    "description": {
+      "pl": "Zmysłowy, muskowy zapach z nutami drzew.",
+      "en": "A sensual musk-driven scent with woody facets.",
+      "de": "Sinnlicher, moschusbetonter Duft mit holzigen Facetten.",
+      "es": "Aroma sensual dominado por almizcle con matices amaderados.",
+      "ar": "عطر حسي يرتكز على المسك مع لمسات خشبية."
+    },
+    "notes": [
+      "Biały musk",
+      "Drzewo sandałowe",
+      "Wanilia"
+    ],
+    "images": [
+      "/assets/product3.jpg"
+    ],
+    "sku": "SZ-50ML",
+    "stock": 20
+  },
+  {
+    "id": 4,
+    "name": "Desert Gold — Saffron Oud",
+    "price": 980,
+    "currency": "EUR",
+    "description": {
+      "pl": "Szlachetny szafran na bazie oud; luksusowa mieszanka, trwała i elegancka.",
+      "en": "Noble saffron over an oud base; a luxurious, lasting and elegant blend.",
+      "de": "Edeler Safran auf Oud-Basis; luxuriös, langlebig und elegant.",
+      "es": "Azafrán noble sobre base de oud; una mezcla lujosa, duradera y elegante.",
+      "ar": "زعفران فاخر على قاعدة عود؛ مزيج فاخر ثابت وأنيق."
+    },
+    "notes": [
+      "Szafran",
+      "Oud",
+      "Ambroxan",
+      "Paczula"
+    ],
+    "images": [
+      "/assets/product4.jpg"
+    ],
+    "sku": "DG-100ML",
+    "stock": 6
+  },
+  {
+    "id": 5,
+    "name": "Layali Velvet — Amber Blossom",
+    "price": 210,
+    "currency": "EUR",
+    "description": {
+      "pl": "Miękka ambra i kwiatowy akord, luksus w kompaktowym flakonie.",
+      "en": "Soft amber and a floral accord; luxury in a compact flacon.",
+      "de": "Sanfte Amber und floraler Akkord; Luxus im kompakten Flakon.",
+      "es": "Ámbar suave y acorde floral; lujo en frasco compacto.",
+      "ar": "عنبر ناعم ونوتة زهرية؛ فخامة في قارورة أنيقة."
+    },
+    "notes": [
+      "Ambra",
+      "Jaśmin",
+      "Heliotrop"
+    ],
+    "images": [
+      "/assets/product5.jpg"
+    ],
+    "sku": "LV-30ML",
+    "stock": 25
+  },
+  {
+    "id": 6,
+    "name": "Pearl of Jannah — Oud Elixir (limitowana)",
+    "price": 3400,
+    "currency": "EUR",
+    "description": {
+      "pl": "Limitowana edycja ręcznie blendowanego oud, fiolka w luksusowym opakowaniu.",
+      "en": "Limited edition hand‑blended oud, presented in a luxurious case.",
+      "de": "Limitierte Edition handgemischten Oud in luxuriöser Kassette.",
+      "es": "Edición limitada de oud mezclado a mano en estuche lujoso.",
+      "ar": "إصدار محدود من عود ممزوج يدويًا في علبة فاخرة."
+    },
+    "notes": [
+      "Najczystszy oud",
+      "Szafran",
+      "Ambra",
+      "Mirra"
+    ],
+    "images": [
+      "/assets/product6.jpg"
+    ],
+    "sku": "PJ-200ML",
+    "stock": 2
+  }
+]

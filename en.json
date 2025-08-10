@@ -1,0 +1,17 @@
+{
+  "brand": "Arabian Luxe",
+  "nav.start": "Home",
+  "nav.perfumy": "Fragrances",
+  "nav.shop": "Shop",
+  "nav.about": "About",
+  "nav.contact": "Contact",
+  "nav.vip": "VIP",
+  "hero.title": "Arabian Luxe",
+  "hero.subtitle": "Luxury Arabian perfumes inspired by Dubai",
+  "hero.cta": "Explore collection",
+  "home.parallax": "Feel Dubai luxury",
+  "shop.cart": "Your cart",
+  "shop.email": "Your email (for confirmation)",
+  "shop.checkout": "Checkout",
+  "currency.label": "Currency"
+}

@@ -1,0 +1,1 @@
+export default function Footer(){return(<footer className='bg-black text-gray-300 py-8 px-8 mt-16'><div className='container'><p>© {new Date().getFullYear()} Arabian Luxe — All rights reserved.</p></div></footer>);}

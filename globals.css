@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --gold:#C9A74A; }
+body { background:#0B0B0B; color:#fff; }
+.text-gold { color: var(--gold); }
+.bg-gold { background: var(--gold); }
+a { text-decoration: none; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }

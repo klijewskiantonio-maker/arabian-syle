@@ -1,0 +1,17 @@
+{
+  "brand": "Arabian Luxe",
+  "nav.start": "Inicio",
+  "nav.perfumy": "Fragancias",
+  "nav.shop": "Tienda",
+  "nav.about": "Sobre nosotros",
+  "nav.contact": "Contacto",
+  "nav.vip": "VIP",
+  "hero.title": "Arabian Luxe",
+  "hero.subtitle": "Perfumes árabes de lujo inspirados en Dubái",
+  "hero.cta": "Explorar colección",
+  "home.parallax": "Siente el lujo de Dubái",
+  "shop.cart": "Tu carrito",
+  "shop.email": "Tu email (para confirmación)",
+  "shop.checkout": "Pagar",
+  "currency.label": "Moneda"
+}

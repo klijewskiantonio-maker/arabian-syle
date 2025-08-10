@@ -1,0 +1,48 @@
+backend:
+  name: github
+  branch: main
+  repo: YOUR_GITHUB_USERNAME/arabian-luxe-ultra # <- zmień na swój repozytorium
+  base_url: https://api.netlify.com  # jeśli używasz Netlify Identity; w GitHub OAuth ustaw callback wg. dokumentacji Decap CMS
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+locale: "pl"
+
+i18n:
+  structure: multiple_folders
+  locales: [pl, en, de, es, ar]
+  default_locale: pl
+
+collections:
+  - name: "products"
+    label: "Produkty"
+    label_singular: "Produkt"
+    folder: "content/products"
+    create: true
+    slug: "{{slug}}"
+    i18n: true
+    fields:
+      - { label: "Nazwa (niezmienna)", name: "name", widget: "string", i18n: duplicate }
+      - { label: "SKU", name: "sku", widget: "string", i18n: duplicate }
+      - { label: "Cena (EUR)", name: "price", widget: "number", value_type: "float", i18n: duplicate }
+      - { label: "Na stanie", name: "stock", widget: "number", i18n: duplicate }
+      - { label: "Zdjęcie główne", name: "image", widget: "image", allow_multiple: false, i18n: duplicate }
+      - { label: "Galeria", name: "gallery", widget: "list", field: { name: "image", label: "Obraz", widget: "image" }, i18n: duplicate }
+      - { label: "Opis", name: "description", widget: "text", i18n: true }
+      - label: "Nuty zapachowe"
+        name: "notes"
+        widget: "list"
+        i18n: true
+        field: { label: "Nuta", name: "note", widget: "string" }
+
+  - name: "pages"
+    label: "Strony (SEO)"
+    files:
+      - label: "SEO — Home"
+        name: "home"
+        file: "content/pages/home.json"
+        i18n: true
+        fields:
+          - { label: "Tytuł", name: "title", widget: "string", i18n: true }
+          - { label: "Opis meta", name: "description", widget: "text", i18n: true }

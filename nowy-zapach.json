@@ -1,0 +1,17 @@
+{
+  "name": "Nowy Zapach — Example",
+  "sku": "EX-50ML",
+  "price": 299,
+  "stock": 50,
+  "image": "/uploads/example.jpg",
+  "gallery": [],
+  "description": "Opis PL (fallback)",
+  "i18n": {
+    "pl": { "description": "Opis po polsku" },
+    "en": { "description": "English description" },
+    "de": { "description": "Deutsche Beschreibung" },
+    "es": { "description": "Descripción en español" },
+    "ar": { "description": "الوصف بالعربية" }
+  },
+  "notes": ["Oud", "Ambra", "Róża"]
+}
